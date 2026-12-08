@@ -1,8 +1,10 @@
 import app from './app.js';
 import { env } from './config/env.js';
 
-const server = app.listen(env.PORT, () => {
-  console.log(`FarmSaathi backend listening on http://localhost:${env.PORT}`);
+const HOST = '0.0.0.0';
+
+const server = app.listen(env.PORT, HOST, () => {
+  console.log(`FarmSaathi backend listening on http://${HOST}:${env.PORT}`);
 });
 
 let isShuttingDown = false;
