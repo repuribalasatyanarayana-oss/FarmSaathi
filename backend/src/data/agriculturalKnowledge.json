@@ -1,0 +1,232 @@
+[
+  {
+    "id": "paddy-water-management-ap-tg",
+    "title": "Paddy / Rice Water Management & Alternate Wetting and Drying (AWD)",
+    "crops": ["paddy", "rice"],
+    "topic": "irrigation",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "paddy", "rice", "water", "irrigation", "awd", "drainage", "kharif", "rabi", "flowering", "panicle",
+      "వరి", "ధాన్యం", "నీరు", "నీటిపారుదల", "నీటి యాజమాన్యం", "పొలం",
+      "धान", "चावल", "सिंचाई", "पानी", "जल निकासी"
+    ],
+    "guidance": [
+      "Maintain shallow submergence (around 2–5 cm) during active tillering, panicle initiation, and flowering stages rather than continuous deep flooding.",
+      "Adopt Alternate Wetting and Drying (AWD) during vegetative stages where irrigation is dependable: re-irrigate once ponded surface water disappears and soil hairline cracks begin or water table drops ~15 cm below the surface.",
+      "Ensure field bunds and drainage channels are clear before heavy rainfall forecasts to prevent prolonged submergence of young seedlings.",
+      "Gradually drain standing water 10–15 days before harvest to support uniform grain maturity and easier harvesting."
+    ],
+    "caution": "Avoid draining fields during active flowering or grain-filling unless excessive floodwater threatens the crop. Confirm local canal or borewell schedules with your Mandal Agriculture Officer or KVK.",
+    "sourceName": "ICAR-Indian Institute of Rice Research (ICAR-IIRR), Hyderabad",
+    "sourceUrl": "https://icar-iirr.org/index.php/en/"
+  },
+  {
+    "id": "paddy-ipm-monitoring-ap-tg",
+    "title": "Paddy / Rice Integrated Pest & Disease Monitoring (Stem Borer, BPH, Blast)",
+    "crops": ["paddy", "rice"],
+    "topic": "pest_disease_ipm",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "paddy", "rice", "stem borer", "bph", "brown planthopper", "blast", "sheath blight", "yellowing", "leaves", "ipm", "pest", "disease",
+      "వరి", "ధాన్యం", "కాండం తొలుచు పురుగు", "సుడిదోమ", "అగ్గి తెగులు", "పురుగు", "తెగులు", "ఆకు",
+      "धान", "चावल", "तना छेदक", "फुदका", "ब्लास्ट", "कीट", "रोग", "पत्ती"
+    ],
+    "guidance": [
+      "Inspect fields weekly for deadhearts, white ears, hopper burn patches, or spindle-shaped leaf lesions, especially during humid, cloudy weather.",
+      "Use pheromone traps (around 4–5 per acre) and light traps for early monitoring of yellow stem borer moths.",
+      "Avoid excessive nitrogen fertilizer top-dressing, which creates lush canopy growth favorable to brown planthopper (BPH) and blast.",
+      "Maintain narrow alleyways (skip rows every 2–3 meters) in dense crops to improve airflow and reduce humidity in the lower canopy."
+    ],
+    "caution": "Leaf yellowing or spots can have multiple causes (nutrient deficiency, water stress, viral, fungal, or insect damage). Do not apply broad-spectrum pesticides blindly; have affected plants examined at your nearest Krishi Vigyan Kendra (KVK), Rythu Bharosa Kendra (AP), or Rythu Vedika (Telangana) before choosing any treatment.",
+    "sourceName": "Professor Jayashankar Telangana Agricultural University (PJTAU)",
+    "sourceUrl": "https://pjtau.edu.in/"
+  },
+  {
+    "id": "cotton-soil-moisture-ap-tg",
+    "title": "Cotton Soil, Drainage & Critical Moisture Management",
+    "crops": ["cotton"],
+    "topic": "irrigation",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "cotton", "black soil", "drainage", "rain", "waterlogging", "flowering", "boll", "irrigation", "drip",
+      "పత్తి", "నల్ల రేగడి", "నీటి ముంపు", "నీటిపారుదల", "పూత",
+      "कपास", "काली मिट्टी", "जलभराव", "सिंचाई", "जल निकासी"
+    ],
+    "guidance": [
+      "Cotton grows well in deep black cotton soils (Vertisols) in Telangana and Andhra Pradesh, provided surface drainage is maintained during intense monsoon rains.",
+      "Open shallow drainage furrows between rows if heavy rain causes standing water, as cotton is highly sensitive to waterlogging.",
+      "Critical moisture stages are squaring, flowering, and boll development; avoid severe moisture stress at these stages to reduce square and boll shedding.",
+      "Where available, drip irrigation helps deliver steady moisture without saturating heavy clay soils."
+    ],
+    "caution": "Excessive late-season irrigation can trigger rank vegetative growth and delay boll opening. Adjust irrigation based on upcoming 3–5 day rainfall forecasts.",
+    "sourceName": "ICAR-Central Institute for Cotton Research (ICAR-CICR)",
+    "sourceUrl": "https://cicr.org.in/"
+  },
+  {
+    "id": "cotton-pink-bollworm-ipm-ap-tg",
+    "title": "Cotton Pink Bollworm & Sucking Pest IPM Practices",
+    "crops": ["cotton"],
+    "topic": "pest_disease_ipm",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "cotton", "pink bollworm", "bollworm", "whitefly", "jassids", "aphids", "rosette", "flower", "trap", "ipm",
+      "పత్తి", "గులాబీ రంగు కాయ తొలుచు పురుగు", "తెల్ల దోమ", "పురుగు", "రసం పీల్చే పురుగులు",
+      "कपास", "गुलाबी सुंडी", "सफेद मक्खी", "रस चूसक कीट", "कीट"
+    ],
+    "guidance": [
+      "Monitor fields from square formation onward for rosette flowers and install pheromone traps (4–5 per acre) to track pink bollworm moth activity.",
+      "Protect natural predators such as ladybird beetles and lacewings by avoiding unnecessary early-season chemical sprays.",
+      "Practice clean cultivation: remove crop residues promptly after final picking and avoid extending the crop beyond the recommended season.",
+      "Check undersides of young leaves regularly for sucking pests (jassids, aphids, whiteflies) during dry warm spells."
+    ],
+    "caution": "Do not mix unverified pesticide cocktails or exceed label recommendations. For Economic Threshold Level (ETL) confirmation and safe locally approved options, consult ICAR-CICR advisories, PJTAU/ANGRAU extension bulletins, or your local Agriculture Officer.",
+    "sourceName": "ICAR-Central Institute for Cotton Research (ICAR-CICR)",
+    "sourceUrl": "https://cicr.org.in/"
+  },
+  {
+    "id": "chilli-irrigation-nursery-ap-tg",
+    "title": "Chilli Nursery Care, Irrigation & Flower-Drop Prevention",
+    "crops": ["chilli"],
+    "topic": "irrigation",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "chilli", "mirchi", "nursery", "irrigation", "drip", "flower drop", "fruit", "waterlogging", "guntur", "khammam",
+      "మిరప", "మిర్చి", "నారుమడి", "నీటిపారుదల", "పూత రాలడం",
+      "मिर्च", "नर्सरी", "सिंचाई", "फूल झड़ना", "जलभराव"
+    ],
+    "guidance": [
+      "Grow chilli seedlings on raised nursery beds with good drainage and protective insect-proof netting where feasible to reduce early virus vector exposure.",
+      "Chilli has a relatively shallow root system and benefits from frequent, light irrigations or drip irrigation rather than heavy flooding.",
+      "Avoid both moisture stress and waterlogging during flowering and fruit setting, as sharp moisture fluctuations increase flower and fruit drop.",
+      "Keep inter-row drainage clear during cyclonic or heavy monsoon rain events common in coastal Andhra Pradesh and Telangana."
+    ],
+    "caution": "Sudden wilting after heavy rain may indicate root stress or soil-borne wilt; avoid flooding the root zone further and seek local KVK/horticulture officer inspection.",
+    "sourceName": "Acharya N.G. Ranga Agricultural University (ANGRAU)",
+    "sourceUrl": "https://angrau.ac.in/"
+  },
+  {
+    "id": "chilli-sucking-pests-fruit-rot-ipm",
+    "title": "Chilli Leaf Curl (Thrips/Mites) & Fruit Rot Preventive IPM",
+    "crops": ["chilli"],
+    "topic": "pest_disease_ipm",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "chilli", "mirchi", "thrips", "mites", "leaf curl", "virus", "anthracnose", "fruit rot", "dieback", "sticky trap", "ipm",
+      "మిరప", "మిర్చి", "ఆకు ముడత", "తామర పురుగులు", "త్రిప్స్", "నల్లి", "కాయ కుళ్ళు", "తెగులు",
+      "मिर्च", "पत्ती मुड़ना", "थ्रिप्स", "माइट्स", "फल सड़न", "रोग", "कीट"
+    ],
+    "guidance": [
+      "Upward leaf curling is often associated with thrips, while downward curling can be linked to mites; both can also co-occur with viral symptoms, so careful inspection with a hand lens is helpful.",
+      "Install blue or yellow sticky traps (around 10–12 per acre) for monitoring sucking pests such as thrips and whiteflies.",
+      "Collect and safely destroy anthracnose/fruit-rot damaged pods and severely virus-affected plants early to limit field spread.",
+      "Maintain recommended plant spacing and avoid overhead watering late in the evening to reduce prolonged leaf and fruit wetness."
+    ],
+    "caution": "Because leaf curl and fruit rot symptoms overlap across pests, mites, fungi, and viruses, do not assume a single diagnosis or apply high-toxicity pesticides without verification from a local Horticulture Officer, ANGRAU/PJTAU station, or KVK.",
+    "sourceName": "ICAR-Indian Institute of Horticultural Research (ICAR-IIHR)",
+    "sourceUrl": "https://www.iihr.res.in/"
+  },
+  {
+    "id": "groundnut-irrigation-gypsum-ap-tg",
+    "title": "Groundnut Critical Irrigation, Pegging & Gypsum Timing",
+    "crops": ["groundnut"],
+    "topic": "irrigation_nutrition",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "groundnut", "peanut", "pegging", "pod", "flowering", "gypsum", "calcium", "red soil", "sandy loam", "rayalaseema",
+      "వేరుశనగ", "పల్లీ", "ఊడలు", "జిప్సం", "నీటిపారుదల",
+      "मूंगफली", "जिप्सम", "सिंचाई", "फली"
+    ],
+    "guidance": [
+      "Groundnut performs well in well-drained red sandy loam soils typical of Rayalaseema (AP) and parts of Telangana.",
+      "Critical moisture periods are flowering, pegging (penetration of pegs into soil), and pod development; moisture stress during pegging reduces pod filling.",
+      "Keep soil friable around the root/pegging zone through timely light inter-cultivation before pegging begins, and avoid disturbing soil once pegs enter the ground.",
+      "Calcium nutrition (commonly supplied via agricultural gypsum at flowering/pegging as per soil test and local university dosage) supports healthy pod and kernel filling."
+    ],
+    "caution": "Apply gypsum and fertilizers strictly according to soil test results and ANGRAU/PJTAU regional recommendations. Avoid waterlogging at harvest to prevent pod sprouting and aflatoxin risk.",
+    "sourceName": "ICAR-Indian Institute of Groundnut Research (ICAR-IIGR)",
+    "sourceUrl": "https://icar-iigr.org.in/"
+  },
+  {
+    "id": "groundnut-leaf-spot-collar-rot-ipm",
+    "title": "Groundnut Tikka Leaf Spot & Collar Rot Preventive Management",
+    "crops": ["groundnut"],
+    "topic": "pest_disease_ipm",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "groundnut", "peanut", "tikka", "leaf spot", "rust", "collar rot", "root rot", "leaf miner", "ipm",
+      "వేరుశనగ", "పల్లీ", "టిక్కా", "ఆకుమచ్చ", "వేరు కుళ్ళు", "తెగులు",
+      "मूंगफली", "टिक्का", "पत्ती धब्बा", "जड़ सड़न", "रोग"
+    ],
+    "guidance": [
+      "Practice crop rotation with cereals such as maize or sorghum to break soil-borne and foliar disease cycles.",
+      "Use clean, bold, graded seeds and follow recommended biological or extension-approved seed treatment practices before sowing to reduce collar rot risk.",
+      "Monitor lower leaves from 30–35 days after sowing for dark brown/black spots (early/late leaf spot) or pustules (rust), especially after humid rainy periods.",
+      "Deep summer ploughing helps expose soil-dwelling pupae of leaf miner and white grubs."
+    ],
+    "caution": "Do not apply unrecommended fungicides or exceed label intervals before harvest. Consult your local KVK or ANGRAU/PJTAU advisory center if leaf spotting spreads rapidly.",
+    "sourceName": "Acharya N.G. Ranga Agricultural University (ANGRAU)",
+    "sourceUrl": "https://angrau.ac.in/"
+  },
+  {
+    "id": "maize-water-drainage-ap-tg",
+    "title": "Maize Critical Irrigation & Waterlogging Prevention",
+    "crops": ["maize"],
+    "topic": "irrigation",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "maize", "corn", "irrigation", "drainage", "waterlogging", "tasseling", "silking", "knee high", "grain filling",
+      "మొక్కజొన్న", "నీటిపారుదల", "నీటి ముంపు",
+      "मक्का", "सिंचाई", "जलभराव", "जल निकासी"
+    ],
+    "guidance": [
+      "Maize is sensitive to both drought and standing water; ridge-and-furrow planting improves drainage during heavy Kharif rains.",
+      "Critical irrigation stages are knee-high, tasseling, silking, and grain-filling; moisture stress during tasseling and silking severely lowers pollination and grain set.",
+      "Drain excess rainwater from the field promptly—standing water for more than 24–48 hours stunts root respiration and causes yellowing."
+    ],
+    "caution": "Yellowing in maize after heavy rain can be caused by poor drainage/root aeration as well as nitrogen leaching. Check drainage before top-dressing fertilizer.",
+    "sourceName": "ICAR-Indian Institute of Maize Research (ICAR-IIMR)",
+    "sourceUrl": "https://www.iimr.res.in/"
+  },
+  {
+    "id": "maize-fall-armyworm-ipm-ap-tg",
+    "title": "Maize Fall Armyworm Scouting & Safe IPM Steps",
+    "crops": ["maize"],
+    "topic": "pest_disease_ipm",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "maize", "corn", "fall armyworm", "faw", "whorl", "caterpillar", "worm", "stem borer", "ipm", "pest",
+      "మొక్కజొన్న", "కత్తెర పురుగు", "పురుగు",
+      "मक्का", "फॉल आर्मीवर्म", "सुंडी", "कीट"
+    ],
+    "guidance": [
+      "Scout maize whorls weekly starting 10–14 days after emergence for window-pane leaf feeding, fresh frass (sawdust-like droppings), or egg masses.",
+      "Early cultural/mechanical steps include hand-crushing egg masses and early larvae during scouting and maintaining clean field borders.",
+      "Install pheromone traps (around 4–5 per acre) to monitor adult moth arrival.",
+      "Biological/botanical options such as neem-based formulations (e.g., azadirachtin/NSKE) or biocontrol agents are prioritized in early IPM stages when guided by extension advisories."
+    ],
+    "caution": "Whorl damage may also come from stem borers or other caterpillars. Never use banned or unregistered pesticides; confirm pest identity and safe whorl-targeted options with PJTAU/ANGRAU or your local KVK.",
+    "sourceName": "ICAR-Indian Institute of Maize Research (ICAR-IIMR)",
+    "sourceUrl": "https://www.iimr.res.in/"
+  },
+  {
+    "id": "weather-spray-irrigation-safety-ap-tg",
+    "title": "Weather-Safe Field Operations, Spraying & Irrigation Planning",
+    "crops": ["general"],
+    "topic": "weather_advisory",
+    "region": "Andhra Pradesh and Telangana",
+    "keywords": [
+      "weather", "rain", "wind", "spray", "spraying", "heat", "humidity", "irrigation", "fertilizer", "advisory",
+      "వాతావరణం", "వర్షం", "గాలి", "పిచికారీ", "ఎండ", "నీటిపారుదల",
+      "मौसम", "बारिश", "हवा", "छिड़काव", "गर्मी", "सिंचाई"
+    ],
+    "guidance": [
+      "Avoid foliar spraying or top-dressing nitrogen immediately before forecasted rain to prevent wash-off, nutrient leaching, and wasted input costs.",
+      "Avoid spraying during high wind speeds (generally above ~10–15 km/h) or peak midday heat to reduce spray drift, rapid evaporation, and crop scorching; prefer calm early morning or late afternoon hours.",
+      "When high temperatures and low humidity are forecast, schedule light irrigations during cooler morning/evening hours to minimize evaporation loss.",
+      "Before heavy rainfall or cyclonic warnings, clear field drainage outlets and delay harvest/drying operations or cover harvested produce safely."
+    ],
+    "caution": "Weather forecasts help plan timing, not replace field-level soil moisture checks. Follow IMD agromet bulletins and local agricultural extension alerts for severe weather.",
+    "sourceName": "India Meteorological Department (IMD) - Agrometeorological Services",
+    "sourceUrl": "https://mausam.imd.gov.in/"
+  }
+]

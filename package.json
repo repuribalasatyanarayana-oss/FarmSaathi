@@ -1,0 +1,19 @@
+{
+  "name": "farmsaathi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FarmSaathi – Your Intelligent Farming Companion",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c green,cyan \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "start": "concurrently -n backend,frontend -c green,cyan \"npm --prefix backend run start\" \"npm --prefix frontend run preview\"",
+    "start:backend": "npm --prefix backend run start",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "install:all": "npm install && npm --prefix frontend install && npm --prefix backend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,187 @@
+:root,
+:root[data-theme='light'] {
+  /* Core FarmSaathi Agricultural Identity Palette */
+  --forest-green: #244B38;
+  --deep-green: #183729;
+  --leaf-green: #63865A;
+  --soft-sage: #E7EEE4;
+  --warm-ivory: #F7F6EF;
+  --pure-white: #FFFFFF;
+  --terracotta: #B96F4C;
+  --warm-charcoal: #303830;
+  --muted-grey: #788078;
+
+  /* High-Contrast Semantic Surface & Content Tokens (Warm Ivory Light Default) */
+  --bg: var(--warm-ivory);
+  --surface: var(--pure-white);
+  --surface-warm: #FCFBF7;
+  --surface-subtle: #F0EFE6;
+  --surface-sage: var(--soft-sage);
+  --text: var(--warm-charcoal);
+  --text-h: var(--forest-green);
+  --text-muted: #4C564C;
+  --text-placeholder: #5B655B;
+  --border: #D4DBD0;
+  --border-strong: #B6C2B1;
+  --code-bg: #F3F4EC;
+
+  --primary: var(--forest-green);
+  --primary-hover: var(--deep-green);
+  --accent: var(--terracotta);
+  --accent-text: #8F4D2E;
+  --accent-soft: rgba(185, 111, 76, 0.11);
+  --accent-border: rgba(185, 111, 76, 0.45);
+
+  --success-text: #1B422E;
+  --success-bg: #E7EEE4;
+  --success-border: #82A779;
+
+  --error-text: #8A2620;
+  --error-bg: #FAF0ED;
+  --error-border: #D59485;
+
+  --warning-text: #3E271A;
+  --warning-bg: #FAF1E7;
+  --warning-border: var(--terracotta);
+
+  --link-color: #1A4732;
+  --link-hover: var(--deep-green);
+  --focus-ring: rgba(36, 75, 56, 0.28);
+
+  --shadow-xs: 0 1px 2px rgba(24, 55, 41, 0.05);
+  --shadow-sm: 0 4px 14px rgba(24, 55, 41, 0.06), 0 1px 3px rgba(24, 55, 41, 0.04);
+  --shadow-md: 0 10px 28px rgba(24, 55, 41, 0.08), 0 2px 6px rgba(24, 55, 41, 0.04);
+
+  --sans: 'DM Sans', 'Noto Sans Devanagari', 'Noto Sans Telugu', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Lora', 'Noto Sans Devanagari', 'Noto Sans Telugu', Georgia, 'Times New Roman', serif;
+  --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color-scheme: light;
+  color: var(--text);
+  background-color: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Optional Forest-Green Dark Theme */
+:root[data-theme='dark'] {
+  --bg: #131A16;
+  --surface: #1A231E;
+  --surface-warm: #1D2721;
+  --surface-subtle: #202C25;
+  --surface-sage: #223328;
+  --text: #E2E7DF;
+  --text-h: #F1F4EC;
+  --text-muted: #B6C2B6;
+  --text-placeholder: #9BA99B;
+  --border: #2F4035;
+  --border-strong: #435A4C;
+  --code-bg: #141D18;
+
+  --primary: #376A4F;
+  --primary-hover: #478263;
+  --accent: #D78C68;
+  --accent-text: #E6A484;
+  --accent-soft: rgba(215, 140, 104, 0.16);
+  --accent-border: rgba(215, 140, 104, 0.45);
+
+  --success-text: #C4E0BD;
+  --success-bg: rgba(99, 134, 90, 0.24);
+  --success-border: rgba(132, 176, 122, 0.55);
+
+  --error-text: #F5B5AD;
+  --error-bg: rgba(185, 84, 72, 0.18);
+  --error-border: rgba(235, 146, 136, 0.48);
+
+  --warning-text: #F5E6D9;
+  --warning-bg: rgba(185, 111, 76, 0.18);
+  --warning-border: #D78C68;
+
+  --link-color: #AED7A4;
+  --link-hover: #CBE8C3;
+  --focus-ring: rgba(174, 215, 164, 0.34);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: clip;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  margin: 0;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--link-color);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--forest-green);
+  outline-offset: 2px;
+}
+
+:root[data-theme='dark'] :focus-visible {
+  outline-color: #AED7A4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
